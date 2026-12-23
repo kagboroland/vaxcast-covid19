@@ -2,6 +2,8 @@
 
 Peut-on prévoir la part de la population d'un pays qui aura reçu au moins une dose dans 30 jours ? Et le Machine Learning fait-il mieux qu'une simple prolongation de la tendance ?
 
+**[Voir le notebook sur Kaggle](https://www.kaggle.com/code/rolandkagbo/vaxcast-pr-voir-la-vaccination-covid-19-30-jrs)**
+
 ![Erreur de prévision par période](figures/graphique_4_erreurs.png)
 
 ## Résultats
