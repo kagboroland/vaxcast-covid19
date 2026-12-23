@@ -1,0 +1,6 @@
+notebooks/data/*.csv
+notebooks/*.png
+notebooks/previsions_30_jours.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
